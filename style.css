@@ -465,3 +465,20 @@ a:focus-visible {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* ALIGN ABOUT SECTION WITH OTHER SECTIONS */
+.about {
+  padding: 90px 8%;
+}
+
+.about-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+/* MOBILE SPACING */
+@media (max-width: 650px) {
+  .about {
+    padding: 70px 6%;
+  }
+}
