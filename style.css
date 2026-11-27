@@ -375,3 +375,93 @@ footer {
     flex-wrap: wrap;
   }
 }
+
+/* ==================================
+   PROFESSIONAL PORTFOLIO ENHANCEMENTS
+================================== */
+
+/* Better typography */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  letter-spacing: 0.1px;
+}
+
+/* Smooth card appearance */
+.skill-card,
+.project-card {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Improve section headings */
+.section-heading h2,
+.contact-section h2 {
+  letter-spacing: -1px;
+}
+
+/* Improve project descriptions */
+.project-card p {
+  line-height: 1.8;
+}
+
+/* Improve service cards */
+.services-grid .skill-card {
+  min-height: 150px;
+}
+
+/* Professional navigation effects */
+.navbar nav a {
+  transition: color 0.25s ease;
+}
+
+/* Improve button interactions */
+.btn {
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.btn:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* Improve card hover effects */
+.skill-card:hover,
+.project-card:hover {
+  box-shadow: 0 15px 35px rgba(56, 189, 248, 0.10);
+}
+
+/* Better mobile readability */
+@media (max-width: 650px) {
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero-card pre {
+    font-size: 11px;
+    padding: 18px;
+  }
+
+  .project-card,
+  .skill-card {
+    padding: 22px;
+  }
+
+  .social-links {
+    gap: 18px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
