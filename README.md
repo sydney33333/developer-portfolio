@@ -64,7 +64,7 @@ Technologies used across the business's software and GIS work include:
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+  https://github.com/sydney33333/developer-portfolio.git
    ```
 
 2. Open the project folder in Visual Studio Code.
