@@ -533,52 +533,56 @@ img {
    FOOTER
 ========================================= */
 
-/* PROFESSIONAL FOOTER */
+/* COMPACT PROFESSIONAL FOOTER */
 
 .site-footer {
     background: #050e1b;
     border-top: 1px solid var(--border);
-    padding: 55px 8% 20px;
+    padding: 30px 8% 15px;
 }
 
 .footer-content {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
-    gap: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
     max-width: 1200px;
     margin: 0 auto;
 }
 
 .footer-brand h3 {
     color: #00d4ff;
-    font-size: 21px;
-    margin-bottom: 15px;
+    font-size: 19px;
+    margin-bottom: 8px;
 }
 
 .footer-brand p {
     color: #8296ae;
-    font-size: 14px;
-    line-height: 1.8;
-    margin-bottom: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 3px 0;
 }
 
 .footer-navigation,
 .footer-social {
     display: flex;
-    flex-direction: column;
-    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
 .footer-navigation h4,
 .footer-social h4 {
     color: #ffffff;
-    margin-bottom: 8px;
+    font-size: 14px;
+    margin: 0;
 }
 
 .footer-navigation a,
 .footer-social a {
     color: #8296ae;
-    font-size: 14px;
+    font-size: 13px;
     text-decoration: none;
     transition: color 0.3s ease;
 }
@@ -590,26 +594,28 @@ img {
 
 .footer-bottom {
     border-top: 1px solid var(--border);
-    margin-top: 40px;
-    padding-top: 20px;
+    margin-top: 25px;
+    padding-top: 15px;
     text-align: center;
 }
 
 .footer-bottom p {
     color: #8296ae;
-    font-size: 13px;
+    font-size: 12px;
 }
 
-/* FOOTER RESPONSIVENESS */
+/* MOBILE FOOTER */
 
 @media (max-width: 700px) {
     .footer-content {
-        grid-template-columns: 1fr;
-        gap: 30px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
     }
 
-    .site-footer {
-        padding: 45px 7% 20px;
+    .footer-navigation,
+    .footer-social {
+        gap: 13px;
     }
 }
 
