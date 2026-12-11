@@ -963,3 +963,26 @@ footer p {
     border-radius: 50%;
     background: #4ade80;
 }
+
+/* FOUNDER SECTION IMPROVEMENTS */
+
+.about-images img {
+    width: 100%;
+    max-width: 380px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 2px solid rgba(0, 212, 255, 0.25);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.about-content h3 {
+    color: #00d4ff;
+    font-size: 18px;
+    margin: 10px 0 18px;
+    font-weight: 600;
+}
+
+.about-content p {
+    line-height: 1.8;
+}
